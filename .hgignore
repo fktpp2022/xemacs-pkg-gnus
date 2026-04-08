@@ -1,0 +1,15 @@
+^#\..*#$
+^\.#
+~$
+\.elc$
+\.html$
+\.info(-\d+)?$
+^lisp/_pkg\.el$
+^lisp/auto-autoloads\.el$
+^lisp/custom-defines\.el$
+^lisp/custom-load\.el$
+^package-info$
+^pdepends\.mk$
+^texi/ps/.*\.ps$
+^texi/ps/.*\.pdf$
+^texi/ps/Makefile$

@@ -1,0 +1,26 @@
+The upstream READMEs have been reorganized as follows:
+
+upstream	package		
+src path	src path	notes
+--------	--------	--------
+README		--		build instructions; not needed
+
+contrib/README	--		description of libraries in upstream
+				contrib directory; not needed
+
+etc/images/	etc/gnus/	copyright and provenance information;
+README		README		edited to reflect images that we
+				include.  installed as etc/gnus/README
+
+etc/images/	etc/gnus/	provenance information.
+GNUS-README	GNUS-README
+
+etc/images/	etc/gnus/	copyright and provenance information.
+gnus/README	README2
+
+etc/images/	etc/gnus/	copyright and provenance information.
+mail/README	README3
+
+etc/images/	etc/smilies/	copyright information.  installed as
+smilies/	README		etc/smilies/README.
+README		
